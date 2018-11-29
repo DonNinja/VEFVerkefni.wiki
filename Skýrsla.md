@@ -7,3 +7,5 @@
 (Bil þar sem ég vann með asp objects og að breyta hvernig vefsíðan lítur út)
 
 13.11.2018: Byrjaði að vinna í C# scripts
+
+29.11.2018: Það var smá villa með .cs file fyrir WebForm2 af því að ég vann það í Visual Studio 2013. Ég náði að laga það.
